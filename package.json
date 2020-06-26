@@ -30,8 +30,8 @@
   "scripts": {
     "analyze": "source-map-explorer 'build/static/js/*.js'",
     "lint": "./node_modules/eslint/bin/eslint.js -c .eslintrc.json --format codeframe 'src/**'",
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
