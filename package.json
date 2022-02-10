@@ -13,7 +13,7 @@
     "enzyme-adapter-react-16": "^1.15.2",
     "lint-staged": "^9.5.0",
     "lodash": "^4.17.15",
-    "node-sass": "^4.13.0",
+    "node-sass": "^7.0.0",
     "popper.js": "^1.16.0",
     "prop-types": "^15.7.2",
     "react": "^16.12.0",
@@ -30,8 +30,8 @@
   "scripts": {
     "analyze": "source-map-explorer 'build/static/js/*.js'",
     "lint": "./node_modules/eslint/bin/eslint.js -c .eslintrc.json --format codeframe 'src/**'",
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
